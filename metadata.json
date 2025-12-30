@@ -1,0 +1,5 @@
+{
+  "name": "FuelFlow",
+  "description": "A responsive, personalized meal plan generator using Gemini AI.",
+  "requestFramePermissions": []
+}
